@@ -1,6 +1,6 @@
 # 👋 Hi, I'm SHRI HARI,aka FEULO. 
 
-🎮 Indie Game Developer | 💻 Full-Stack Web Dev Learner | ⚙️ Mechanical Engineering Student  
+🎮 Indie Game Developer | ⚙️ Mechanical Engineering Student  
 ✨ Passionate about **designing**, **developing**, and bringing ideas to life through code and creativity.
 
 [![Instagram](https://img.shields.io/badge/@feulo_-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/_feulo_)
@@ -26,9 +26,6 @@
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 
-### 🌐 Web Development  
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
 ### 🔧 Version Control  
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -47,7 +44,7 @@
 
 ## 🎯 About Me
 
-I’m a **Mechanical Engineering student** who discovered a passion for **game design** and **web development**.  
+I’m a **Mechanical Engineering student** who discovered a passion for **game design**
 I love turning ideas into engaging digital experiences—whether it's a dungeon game or a clean user interface.
 
 ---
